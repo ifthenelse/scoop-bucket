@@ -1,0 +1,16 @@
+{
+  "version": "0.6.3",
+  "description": "Unofficial command line for Migadu email hosting",
+  "homepage": "https://ifthenelse.github.io/migadu-cli/",
+  "license": "MIT",
+  "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v0.6.3/migadu-v0.6.3-windows-x64.zip",
+  "hash": "cfcbd50ff13b7537aefb2226fb59e4ceebd6a9ba81fa83d1f3d92cc80c3e8ddb",
+  "extract_dir": "migadu-v0.6.3-windows-x64",
+  "bin": "migadu.exe",
+  "checkver": { "github": "https://github.com/ifthenelse/migadu-cli" },
+  "autoupdate": {
+    "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v$version/migadu-v$version-windows-x64.zip",
+    "hash": { "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v$version/SHA256SUMS", "regex": "$sha256\\s+migadu-v$version-windows-x64.zip" },
+    "extract_dir": "migadu-v$version-windows-x64"
+  }
+}

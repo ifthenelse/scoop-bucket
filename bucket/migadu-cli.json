@@ -1,16 +1,23 @@
 {
-  "version": "0.7.1",
-  "description": "Unofficial command-line for Migadu email hosting",
-  "homepage": "https://ifthenelse.github.io/migadu-cli/",
-  "license": "MIT",
-  "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v0.7.1/migadu-v0.7.1-windows-x64.zip",
-  "hash": "ae44e8d4edc5484da9bb529340e7a9077b26cf32de60b6abeede9b6e7c50b48a",
-  "extract_dir": "migadu-v0.7.1-windows-x64",
-  "bin": "migadu.exe",
-  "checkver": { "github": "https://github.com/ifthenelse/migadu-cli" },
-  "autoupdate": {
-    "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v$version/migadu-v$version-windows-x64.zip",
-    "hash": { "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v$version/SHA256SUMS", "regex": "$sha256\\s+migadu-v$version-windows-x64.zip" },
-    "extract_dir": "migadu-v$version-windows-x64"
-  }
+    "version": "0.9.3",
+    "description": "Cross-platform CLI for the Migadu email hosting API",
+    "homepage": "https://github.com/ifthenelse/migadu-cli",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v0.9.3/migadu-v0.9.3-windows-x64.zip",
+            "hash": "9dc2020b313825078f0683499107898794cd6152f00815d60e1011753aa119fc",
+            "extract_dir": "migadu-v0.9.3-windows-x64"
+        }
+    },
+    "bin": "migadu.exe",
+    "checkver": { "github": "https://github.com/ifthenelse/migadu-cli" },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ifthenelse/migadu-cli/releases/download/v$version/migadu-v$version-windows-x64.zip",
+                "extract_dir": "migadu-v$version-windows-x64"
+            }
+        }
+    }
 }
